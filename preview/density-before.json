@@ -1,0 +1,20 @@
+[
+  {
+    "route": "#/overview",
+    "mainWidth": 1168,
+    "contentHeight": 1608,
+    "headerHeight": 72,
+    "visibleRows": 0,
+    "firstRowY": 1031.296875,
+    "tableFont": "14px"
+  },
+  {
+    "route": "#/devices",
+    "mainWidth": 1168,
+    "contentHeight": 3358,
+    "headerHeight": 72,
+    "visibleRows": 4,
+    "firstRowY": 512.21875,
+    "tableFont": "14px"
+  }
+]
